@@ -41,7 +41,9 @@ calculator in any ASE workflow. You can also check the :ref:`corresponding
 tutorial <atomistic-tutorial-md>`. To compute rotationally-averaged energies,
 forces, and stresses with non-equivariant architectures, wrap the model with
 :py:meth:`metatomic.torch.o3.SymmetrizedModel.wrap` before passing it to the
-calculator.
+calculator. To relax a structure to a minimum of the rotationally-averaged
+energy at the cost of one model evaluation per step, use
+:py:class:`metatomic_ase.CycledGridOptimizer`.
 
 .. _ase-integration-api:
 
@@ -53,3 +55,6 @@ API documentation
 .. autoclass:: metatomic_ase.MetatomicCalculator
     :show-inheritance:
     :members:
+
+.. autoclass:: metatomic_ase.CycledGridOptimizer
+    :show-inheritance:

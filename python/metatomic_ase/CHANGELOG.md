@@ -16,6 +16,13 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Removed
 -->
 
+### Added
+
+- `CycledGridOptimizer`, a geometry optimizer that evaluates the model in a
+  different operation of an O(3) quadrature grid at every step, and converges to
+  a minimum of the rotationally-averaged energy with one model evaluation per
+  step.
+
 ### Fixed
 
 - Systems periodic along some directions only (e.g. slabs) no longer use nvalchemi for the neighbor list calculation since they are not supported
